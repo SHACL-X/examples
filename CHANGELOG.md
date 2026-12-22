@@ -1,3 +1,18 @@
+## [1.0.3](https://github.com/SHACL-X/examples/compare/1.0.2...1.0.3) (2026-12-22)
+
+### Dependency updates
+
+* **core-deps:** update nginx docker tag to v1.31.11 ([fb7d448](https://github.com/SHACL-X/examples/commit/fb7d448a9ea7eb63dae1f34bc5be85919e1cacd5))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.1.0 ([5786b44](https://github.com/SHACL-X/examples/commit/5786b44c0514fdb3397e2d9ef45b62d8919884bc))
+* **deps:** update actions/setup-node action to v7.2.0 ([6cb8bde](https://github.com/SHACL-X/examples/commit/6cb8bde7bd97567ed72e9be0124370507151ad8b))
+* **deps:** update dependency node to 26.15 ([c88b00c](https://github.com/SHACL-X/examples/commit/c88b00cae9cb55f30e6124c4181ff5df2a7dd1ed))
+* **deps:** update dependency node to v26 ([c932342](https://github.com/SHACL-X/examples/commit/c93234276cdd9af40db7e6d4a8dc4db836045ab4))
+* **deps:** update docker/login-action action to v4.7.0 ([d371846](https://github.com/SHACL-X/examples/commit/d3718462428da64ea052732850565243158ed014))
+* **deps:** update docker/login-action action to v4.8.0 ([0abb8da](https://github.com/SHACL-X/examples/commit/0abb8da79de2bb009ac9e0b916719622385d93a0))
+
 ## [1.0.2](https://github.com/SHACL-X/examples/compare/1.0.1...1.0.2) (2026-09-28)
 
 ### Dependency updates
